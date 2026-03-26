@@ -1,0 +1,21 @@
+product_id,title,stock_level,reorder_point,warehouse_location,last_restock_date,supplier,lead_time_days
+B001,A Light in the Attic,45,20,WH-A1,2024-02-15,BookSupply Co,7
+B002,Tipping the Velvet,12,15,WH-A2,2024-02-10,LitDistributors,5
+B003,Soumission,30,15,WH-A3,2024-02-12,BookSupply Co,7
+B004,Sharp Objects,8,20,WH-A4,2024-01-28,PageTurners Ltd,10
+B005,Sapiens: A Brief History,3,30,WH-B2,2024-01-15,BigBooks Inc,14
+B006,The Requiem Red,55,10,WH-B3,2024-02-18,LitDistributors,5
+B007,The Dirty Little Secrets,22,15,WH-B4,2024-02-05,PageTurners Ltd,10
+B008,The Coming Woman,18,12,WH-C1,2024-02-01,BookSupply Co,7
+B009,The Boys in the Boat,7,15,WH-C2,2024-01-20,BigBooks Inc,14
+B010,The Black Maria,60,20,WH-C3,2024-02-20,LitDistributors,5
+B011,Starving Hearts,95,30,WH-C4,2024-02-17,BookSupply Co,7
+B012,Shakespeare's Sonnets,14,20,WH-D1,2024-02-08,PageTurners Ltd,10
+B013,Set Me Free,25,15,WH-D2,2024-02-14,LitDistributors,5
+B014,Scott Pilgrims Precious Little Life,40,20,WH-D3,2024-02-16,BigBooks Inc,14
+B015,Rip it Up,5,15,WH-D4,2024-01-10,BookSupply Co,7
+B016,Our Band Could Be Your Life,32,15,WH-E1,2024-02-13,PageTurners Ltd,10
+B017,Olio,19,10,WH-E2,2024-02-09,LitDistributors,5
+B018,Mesaerion,11,15,WH-E3,2024-01-25,BigBooks Inc,14
+B019,Libertarianism,28,10,WH-E4,2024-02-11,BookSupply Co,7
+B020,Its Only the Himalayas,6,20,WH-F1,2024-01-18,PageTurners Ltd,10
